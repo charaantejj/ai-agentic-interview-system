@@ -41,10 +41,10 @@ export default function Header() {
           {/* Logo */}
           <Link href="/dashboard" className="flex items-center gap-3">
             <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-indigo-600 font-bold text-white text-base shadow-sm">
-              AI
+              MM
             </div>
             <span className="hidden sm:inline-block text-base font-semibold text-slate-900 tracking-wide font-heading">
-              AI Agentic Interview System
+              MockMinds
             </span>
           </Link>
 

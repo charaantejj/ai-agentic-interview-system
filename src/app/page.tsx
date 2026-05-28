@@ -89,10 +89,10 @@ export default function LoginPage() {
         {/* App Logo & Name */}
         <div className="flex items-center gap-3">
           <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-indigo-600 font-bold text-white text-lg tracking-wide shadow-md shadow-indigo-600/20">
-            AI
+            MM
           </div>
           <span className="text-lg font-semibold tracking-wide font-heading">
-            AI Agentic Interview System
+            MockMinds
           </span>
         </div>
 
@@ -119,7 +119,7 @@ export default function LoginPage() {
 
         {/* Footer info */}
         <div className="text-xs text-slate-500 font-medium">
-          © {new Date().getFullYear()} AI Agentic Interview System. Powered by Gemini.
+          © {new Date().getFullYear()} MockMinds. Powered by Gemini.
         </div>
       </section>
 

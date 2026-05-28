@@ -1,4 +1,4 @@
-# AI Agentic Interview System
+# MockMinds
 
 An advanced, AI-powered preparation platform designed to help software engineering candidates practice, refine, and ace high-standard interviews at multi-national corporations (MNCs). The system features real-time voice and text mock interviews, automated qualitative evaluations using Google Gemini, interactive coding practice, and comprehensive topic guides.
 
@@ -137,7 +137,7 @@ NEXT_PUBLIC_SUPABASE_ANON_KEY=your_supabase_anon_key
 1.  Clone the repository and navigate to the directory:
     ```bash
     git clone <repository-url>
-    cd ai-agentic-interview-system
+    cd mockminds
     ```
 2.  Install packages:
     ```bash

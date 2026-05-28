@@ -14,7 +14,7 @@ const outfit = Outfit({
 });
 
 export const metadata: Metadata = {
-  title: "AI Agentic Interview System - Ace your next MNC interview",
+  title: "MockMinds - Ace your next MNC interview",
   description: "Practice with an AI interviewer trained on real MNC interview patterns. Experience voice & text mock sessions, and receive comprehensive performance reports.",
 };
 
